@@ -1,7 +1,7 @@
 # TER3
 
 Connecteur OAuth pour Notion
-
+ PROJET FAIT PAR DAMIEN
 Une solution open source permettant de connecter une application web à Notion via OAuth 2.0, incluant le stockage sécurisé des jetons, la gestion des sessions via Redis, ainsi que des appels directs à l'API REST de Notion.
 
 
